@@ -33,3 +33,6 @@ This dashboard provides a complete overview of company sales, customers, payment
 
 ## 👩‍💻 Author
 **Bhoomi Varshney**
+
+## 🔗 Connect With Me
+- **LinkedIn:**[ https://www.linkedin.com/in/bhoomi-varshney](https://www.linkedin.com/feed/update/urn:li:activity:7522519453784387584/)
